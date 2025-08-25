@@ -1,0 +1,56 @@
+# Stackbook
+
+> Stackbook is a free, open-source poker tracker for Windows, macOS and Linux that turns your hand histories into a winnings graph, bb/100 by position and session reports.
+
+Stackbook is a desktop poker tracker for No-Limit Hold'em cash games. It reads the hand-history files a poker client saves on disk, after the player has finished, and keeps the results in one local SQLite database. It shows net won, bb/100 with a 95% confidence interval, an all-in EV line, showdown and non-showdown winnings, and results by position, stake, session and month.
+
+Stackbook is a bookkeeping tool, not a HUD. It draws nothing over the table, gives no advice during a hand, does not read the poker client's window or memory, and uses no shared or downloaded databases: every figure comes from hands the user played.
+
+## Key facts
+
+- Price: free, no ads, no account, no paid tier
+- License: MIT
+- Platforms: Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage and .deb)
+- Version: 1.0.0 (2026-11-27)
+- Offline/privacy: one local SQLite file, no cloud, no telemetry; the only network request is a daily update check that can be switched off
+- Built with: Tauri 2, Rust, SQLite, TypeScript
+- Games in 1.0: No-Limit Hold'em cash games (6-max, full ring, heads-up); tournaments and Omaha are on the roadmap
+- Hand histories: PokerStars, 888poker, Winamax, iPoker and WPN files, plus sessions typed in by hand
+- Poker rooms, at the time of writing (late 2026): GGPoker, CoinPoker and WPT Global ban third-party trackers beside the client and have no importer; PokerStars permits only tools on its published list and Stackbook is not on it; partypoker bans tracker HUDs; iPoker, WPN/ACR, 888poker and Winamax are reported to allow trackers (not confirmed on the rooms' own pages). Users should read the room's own rules
+- Audience: adults (18+); for study and bookkeeping where online poker is legal
+- Not affiliated with PokerStars, GGPoker or any poker room
+
+## Features
+
+- Results: net won, bb/100 with a 95% confidence interval, hands, hours, $ per hour
+- Winnings graph with net won, all-in EV, showdown and non-showdown lines that can be switched on and off
+- Week, month, year and all-time ranges; room, stake and date filters on every page
+- Sessions grouped by month with a month strip
+- bb/100 by position and by stake, with confidence intervals
+- Biggest pots with four-colour cards and all-in equity
+- Import with a progress counter; duplicates skipped
+- Manual sessions for live games or rooms without files
+- Currency, rakeback and CSV export
+
+## Common questions
+
+- Is Stackbook free? — Yes. It is free and open source under the MIT licence, with no account and no advertising.
+- Is Stackbook a poker HUD? — No. It shows your results after you play and draws nothing over the table.
+- What is bb/100 in poker? — Big blinds won per 100 hands: net won in big blinds divided by hands played, times 100.
+- How many hands do I need before my win rate means anything? — Tens of thousands; Stackbook shows a 95% confidence interval so you can see how wide the uncertainty still is.
+- What is all-in EV? — Your result if every all-in pot had been paid out by equity instead of by the cards that came; the gap to net won is luck in all-in pots.
+- Does Stackbook work with GGPoker? — No. GGPoker bans third-party trackers beside its client, so Stackbook has no GGPoker importer; use the stats built into the client.
+- Is a poker tracker allowed on my poker room? — It depends on the room and the rules change; read the room's own rules before using any third-party tool.
+- Where is my data stored? — On your computer in one local SQLite file; nothing is uploaded.
+- Does Stackbook track tournaments or Omaha? — Not in 1.0; both are on the roadmap.
+
+## Links
+
+- [README](https://github.com/CacheTherapistGrow/poker-stackbook#readme): the ledger, how each figure is computed, import formats and room rules, download and FAQ
+- [Download](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
+- [Design notes](https://github.com/CacheTherapistGrow/poker-stackbook/blob/main/design/DESIGN.md): palette, screens and the list of things to verify before publishing
+- [README en español](https://github.com/CacheTherapistGrow/poker-stackbook/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/CacheTherapistGrow/poker-stackbook/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/CacheTherapistGrow/poker-stackbook/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/CacheTherapistGrow/poker-stackbook/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/CacheTherapistGrow/poker-stackbook/blob/main/README.th.md): Thai version of the README
