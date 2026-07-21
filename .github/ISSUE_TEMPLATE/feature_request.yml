@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature or improvement for Stackbook
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "I also play Zoom tables and want them as a separate stake in the filter…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? For a new hand-history format, name the room and link its rules on trackers.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea keeps all data on the user's computer
+          required: true
+        - label: The idea adds no HUD, no advice during a hand, no reading of the poker client and no shared database
+          required: true

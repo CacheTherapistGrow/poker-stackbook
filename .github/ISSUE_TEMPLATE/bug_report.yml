@@ -1,0 +1,48 @@
+name: Bug report
+description: Something is not working in Stackbook
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/CacheTherapistGrow/poker-stackbook/issues) first.
+        Please do not attach whole hand-history folders. If a sample hand is needed, replace every screen name first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Imported 2,400 NL50 hands from PokerStars  2. Results shows +3.1 bb/100  3. My own sum of the sessions gives +2.6 bb/100"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Results / graph, Sessions, Positions, Hands / biggest pots, Import, Settings / CSV export, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Stackbook version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: room
+    attributes:
+      label: Poker room and game (for import or figure problems)
+      placeholder: "888poker, NL25 6-max cash, English client"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log / sample hand (screen names replaced)
+      render: shell
