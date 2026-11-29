@@ -34,7 +34,7 @@ npm run tauri dev
 - One topic per PR, with a short description and a linked issue.
 - **Parsers**: add fixture files with invented screen names to `tests/fixtures/` and a test for every figure the parser feeds (stakes, positions, pot, rake, all-in equity). Add the room to the room list with its rule on trackers, a source link and the date you checked it. Only rooms that allow trackers get a parser.
 - **Figures**: if you change how a number is computed, update the formula in the README section "How each figure is computed" in the same PR.
-- **UI** changes follow `design notes`: ledger look, SF Mono for every figure, one flat gold accent `#f2c14e`, 1px hairlines, flat fills only, no emoji. Re-render the screenshots with `python design/render.py .`
+- **UI** changes follow `design notes`: ledger look, SF Mono for every figure, one flat gold accent `#f2c14e`, 1px hairlines, flat fills only, no emoji. Re-render the screenshots with `re-render the screenshots`
 - No new network requests without discussion. The only automatic request is the update check.
 - Update `CHANGELOG.md` under **Unreleased**.
 

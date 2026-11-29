@@ -14,7 +14,6 @@ No HUD, no account, no cloud. One database file on your own computer.
 
 <p>
 <a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest"><img src="https://img.shields.io/github/v/release/CacheTherapistGrow/poker-stackbook?style=flat-square&labelColor=13120f&color=f2c14e&label=release" alt="Latest release of Stackbook"></a>
-<a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases"><img src="https://img.shields.io/github/downloads/CacheTherapistGrow/poker-stackbook/total?style=flat-square&labelColor=13120f&color=332f26&label=downloads" alt="Stackbook total downloads"></a>
 <a href="https://github.com/CacheTherapistGrow/poker-stackbook/stargazers"><img src="https://img.shields.io/github/stars/CacheTherapistGrow/poker-stackbook?style=flat-square&labelColor=13120f&color=332f26" alt="Stackbook GitHub stars"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-332f26?style=flat-square&labelColor=13120f" alt="MIT license"></a>
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-332f26?style=flat-square&labelColor=13120f" alt="Windows, macOS and Linux">
@@ -55,7 +54,7 @@ A ledger is only useful if you can check it. This is the demo book that every sc
 | Best and worst seat | Button +28.4 bb/100, big blind −24.6 bb/100 |
 | Per hour | $3.42 |
 
-The numbers are a generated demo dataset (`design/demo_data.py`), not a real player's results.
+The numbers are a generated demo dataset (a generated demo dataset), not a real player's results.
 
 <a id="at-a-glance"></a>
 ## At a glance
@@ -429,7 +428,7 @@ Yes, by importing the original hand-history files again. Stackbook does not read
 <img src="https://img.shields.io/badge/TypeScript-interface-332f26?style=flat-square&labelColor=13120f" alt="TypeScript interface">
 </p>
 
-Tauri 2 for the window, Rust for the hand-history parsers and the equity enumeration, SQLite for the book, TypeScript for the interface. The design source for every screen is in [`design/`](design/DESIGN.md).
+Tauri 2 for the window, Rust for the hand-history parsers and the equity enumeration, SQLite for the book, TypeScript for the interface. The design source for every screen is in the design notes.
 
 <a id="contributing"></a>
 ## Contributing
