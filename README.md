@@ -458,3 +458,7 @@ Stackbook is an independent project. It is not affiliated with PokerStars, GGPok
 <sub>If Stackbook keeps your books, a star on the repository helps other players find it.</sub><br>
 <sub><b>Keywords:</b> free poker tracker · poker winrate tracker · bb/100 · all-in EV graph · poker results tracker · poker session tracker · hand history tracker · poker tracker for Linux · poker tracker for Mac · open-source poker software</sub>
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
