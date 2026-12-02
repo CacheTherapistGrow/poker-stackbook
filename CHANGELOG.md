@@ -5,6 +5,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
+### Added
+- Week and month rollups under the winnings graph
+- All-in EV line can be hidden for a clean profit view
+
+### Fixed
+- Import of hand histories split across monthly folders
+
+**Windows 10/11, macOS, Linux. MIT license.**
+
+
 ## [1.0.0] - 2026-11-27
 
 ### Added

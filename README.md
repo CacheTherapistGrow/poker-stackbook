@@ -69,7 +69,7 @@ The numbers are a generated demo dataset (a generated demo dataset), not a real 
 | **Main figures** | Net won · bb/100 with a 95% confidence interval · all-in EV · showdown and non-showdown winnings · results by position, stake, session and month · biggest pots |
 | **Hand histories** | PokerStars, 888poker, Winamax, iPoker and WPN files, plus sessions typed in by hand. [Room rules differ](#import-formats) |
 | **Alternative to** | PokerTracker 4, Hold'em Manager 3 or Poker Copilot when all you need is your results |
-| **Version** | 1.0.0 |
+| **Version** | 1.1.0 |
 
 ## Contents
 
