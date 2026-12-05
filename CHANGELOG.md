@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.1 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Stack chart keeps zoom level when a new street lands
+- Note export renders correctly on Windows 10
+
 ## [1.1.0] - 2026-12-02
 
 ### Added
