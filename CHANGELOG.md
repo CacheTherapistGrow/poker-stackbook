@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.3 — 07 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Stack chart redraws instantly after a big pot
+- Note list keeps scroll position on refresh
+
 ## 1.1.2 — 06 December 2026
 
 A maintenance release.
