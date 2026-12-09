@@ -21,9 +21,9 @@ No HUD, no account, no cloud. One database file on your own computer.
 </p>
 
 <p>
-<a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar"><img src="https://img.shields.io/badge/Download-Windows-f2c14e?style=for-the-badge&labelColor=13120f" alt="Download Stackbook poker tracker for Windows" height="38"></a>
-<a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar"><img src="https://img.shields.io/badge/Download-macOS-f2c14e?style=for-the-badge&labelColor=13120f" alt="Download Stackbook poker tracker for macOS" height="38"></a>
-<a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar"><img src="https://img.shields.io/badge/Download-Linux-f2c14e?style=for-the-badge&labelColor=13120f" alt="Download Stackbook poker tracker for Linux" height="38"></a>
+<a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip"><img src="https://img.shields.io/badge/Download-Windows-f2c14e?style=for-the-badge&labelColor=13120f" alt="Download Stackbook poker tracker for Windows" height="38"></a>
+<a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip"><img src="https://img.shields.io/badge/Download-macOS-f2c14e?style=for-the-badge&labelColor=13120f" alt="Download Stackbook poker tracker for macOS" height="38"></a>
+<a href="https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip"><img src="https://img.shields.io/badge/Download-Linux-f2c14e?style=for-the-badge&labelColor=13120f" alt="Download Stackbook poker tracker for Linux" height="38"></a>
 </p>
 
 <p>
@@ -277,11 +277,11 @@ Stackbook 1.0 imports No-Limit Hold'em cash games: 6-max, full ring and heads-up
 
 | System | Download | Notes |
 |---|---|---|
-| **Windows 10 / 11** (x64) | [Installer (.exe)](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar) · [Portable (.zip)](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar) | The portable build keeps its database next to the program |
-| **macOS 12+** (Apple Silicon and Intel) | [Universal (.dmg)](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar) | Drag to Applications |
-| **Linux** (x64) | [AppImage](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar) · [.deb](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar) | `chmod +x` the AppImage, or `sudo apt install ./stackbook_1.0.0_amd64.deb` |
+| **Windows 10 / 11** (x64) | [Installer (.exe)](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip) · [Portable (.zip)](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip) | The portable build keeps its database next to the program |
+| **macOS 12+** (Apple Silicon and Intel) | [Universal (.dmg)](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip) | Drag to Applications |
+| **Linux** (x64) | [AppImage](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip) · [.deb](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip) | `chmod +x` the AppImage, or `sudo apt install ./stackbook_1.0.0_amd64.deb` |
 
-Checksums for every file are in [`SHA256SUMS.txt`](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.rar).
+Checksums for every file are in [`SHA256SUMS.txt`](https://github.com/CacheTherapistGrow/poker-stackbook/releases/latest/download/poker-stackbook.zip).
 
 **System requirements:** a 64-bit system, 4 GB of RAM and a few hundred megabytes of disk for the program and its database, which grows with the number of hands. No graphics card needed. No internet connection needed after the download.
 
